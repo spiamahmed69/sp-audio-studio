@@ -1,0 +1,25 @@
+/* SP Audio Studio — responsive rules. Breakpoints: 900px and 600px. */
+@media (max-width: 900px){
+  .hero-grid{grid-template-columns:1fr}
+  .recorder-grid{grid-template-columns:1fr}
+  .rec-timer{font-size:2.1rem}
+  .controls-grid{grid-template-columns:1fr}
+  .trim-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .main-nav{margin-left:0}
+}
+@media (max-width: 600px){
+  h1{font-size:1.8rem}
+  h2{font-size:1.3rem}
+  .hero{padding:38px 0 30px}
+  .panel{padding:16px}
+  .header-inner{padding:10px 16px;gap:12px}
+  .brand b{font-size:1.02rem}
+  .main-nav a{padding:6px 9px;font-size:.88rem}
+  .rec-timer{font-size:1.9rem}
+  .seek-row{grid-template-columns:52px 1fr 52px;gap:8px}
+  .footer-grid{grid-template-columns:1fr}
+  .dev-card{flex-direction:column}
+  .big-404{font-size:3.6rem}
+  .btn-row .btn{flex:1 1 auto;text-align:center}
+}
