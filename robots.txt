@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /404.html
+
+Sitemap: https://spiamahmed69.github.io/sp-audio-studio/sitemap.xml
